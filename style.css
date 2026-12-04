@@ -168,3 +168,44 @@ a:hover {                         /* <a> als je er met de muis op staat */
   width: 250px;
   padding-left: 15px;
 }
+
+.item-plaatje6 {
+  float: left;
+  width: 250px;
+  padding-left: 15px;
+  padding-top: 20px;
+}
+
+.item-plaatje7 {
+  float: right;
+  width: 250px;
+  padding-left: 15px;
+}
+
+.knop {
+  color: black;
+}
+
+.eva-title1 {
+  float: right;
+  color:cornflowerblue;
+  
+}
+
+.eva-title2 {
+  float: left;
+  color:#A0DE59
+  
+}
+
+.eva-title3 {
+  float: right;
+  color:rgb(202, 104, 58);
+  
+}
+
+.eva-title4 {
+  float: left;
+  color:rgb(60, 30, 114);
+  
+}
