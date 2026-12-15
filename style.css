@@ -18,7 +18,7 @@
 /* Basisinstellingen voor alle pagina's, alleen aanpassen als je pro wilt worden */
 
 * {                               /* geldt voor alles */
-  box-sizing: border-box;         /* zorg dat border meetelt bij de width en height van boxen */
+  box-sizing: none;         /* zorg dat border meetelt bij de width en height van boxen */
   margin: 0px;                    /* standaard marge 0 pixels */
 }
 
@@ -28,7 +28,7 @@ html, body {                      /* geldt voor html en body */
 }  
 
 div {                             /* geldt voor div */
-  overflow: hidden;               /* zorgt dat een <div> de hoogte krijgt van wat erin zit
+  overflow: hidden;             /* zorgt dat een <div> de hoogte krijgt van wat erin zit
                                      (anders tellen de floats erin niet mee voor de hoogte
                                      en wordt dus wel eens hoogte 0) */
 }
@@ -91,6 +91,12 @@ a:hover {                         /* <a> als je er met de muis op staat */
   padding: 0;
   background-color: #dddddd;
   overflow: hidden;
+  top: 0;
+  left: 0;
+  width: 100px;
+  height: 100vh;
+  float: left;
+  position: fixed;
 }
 
 .nav ul li {                     /* <li> die child is van <ul> die op zijn beurt child is van <nav> */
@@ -99,10 +105,11 @@ a:hover {                         /* <a> als je er met de muis op staat */
 
 .nav li a {
   display: block;
-  color: rgb(121, 43, 185);
+  color: rgb(0, 0, 0);
   text-align: center;
   padding: 14px 16px;
-  text-decoration: none;
+  text-decoration: #5F2A62;
+  float: left;
 }
 
 .nav li a:hover {
